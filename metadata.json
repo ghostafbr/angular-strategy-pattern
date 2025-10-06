@@ -1,0 +1,5 @@
+{
+  "name": "Strategy Pattern: E-commerce Discounts",
+  "description": "A simple application to demonstrate the Strategy design pattern using an e-commerce discount system. Users can select different discount strategies (Seasonal, VIP, Coupon, Volume) and see the final price calculated accordingly.",
+  "requestFramePermissions": []
+}
